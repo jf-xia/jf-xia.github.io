@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="zh-Hans-CN">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>深圳市乐学免教育科技有限公司</title>
+    <meta name="description" content="深圳市乐学免教育科技有限公司，成立于2019年04月19日。致力于以科技创新提升学习与教学体验，提供专业、普惠与高效的教育服务。" />
+    <meta name="format-detection" content="telephone=no,email=no,address=no" />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:title" content="深圳市乐学免教育科技有限公司" />
+    <meta property="og:description" content="成立日期：2019年04月19日；地址：深圳市福田区莲花街道莲花北社区莲花路1116号莲花北村39栋。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <style>
+        :root {
+            /* EduTech 风格配色（明亮、理性、科技感） */
+            --bg: #f8fafc;
+            /* slate-50 */
+            --fg: #0f172a;
+            /* slate-900 */
+            --muted: #64748b;
+            /* slate-500 */
+            --brand: #2563eb;
+            /* blue-600 主色 */
+            --accent: #06b6d4;
+            /* cyan-500 辅色 */
+            --brand-weak: #dbeafe;
+            /* blue-100 背景光 */
+            --card: #ffffff;
+            /* 纯白卡片 */
+            --border: #e2e8f0;
+            /* slate-200 边框 */
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                /* 深色模式：深海蓝基调，提升对比度与科技感 */
+                --bg: #0b1220;
+                /* 深海蓝 */
+                --fg: #e6eefc;
+                /* 略偏蓝的前景色 */
+                --muted: #94a3b8;
+                /* slate-400/500 */
+                --brand: #60a5fa;
+                /* blue-400 */
+                --accent: #22d3ee;
+                /* cyan-400 */
+                --brand-weak: #0b1b33;
+                /* 深色背景光 */
+                --card: #0f172a;
+                /* slate-900 */
+                --border: #1e293b;
+                /* slate-800 */
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif;
+            color: var(--fg);
+            background: var(--bg);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            color: var(--brand);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: min(1100px, 92vw);
+            margin: 0 auto;
+            padding: 0 0 48px;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: saturate(180%) blur(10px);
+            background: color-mix(in srgb, var(--bg) 85%, transparent);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 0;
+        }
+
+        .brand {
+            font-weight: 700;
+            letter-spacing: .5px;
+        }
+
+        .nav a {
+            margin-left: 16px;
+            color: var(--fg);
+        }
+
+        .nav a:hover {
+            color: var(--brand);
+        }
+
+        .hero {
+            padding: 72px 0 40px;
+            /* 叠加蓝/青柔光，营造教育科技氛围 */
+            background:
+                radial-gradient(1000px 500px at 20% -10%, color-mix(in srgb, var(--brand) 16%, transparent), transparent 60%),
+                radial-gradient(800px 400px at 90% 10%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 60%),
+                var(--brand-weak);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hero h1 {
+            font-size: clamp(28px, 4vw, 40px);
+            margin: 0 0 12px;
+        }
+
+        .hero p {
+            margin: 6px 0;
+            color: var(--muted);
+        }
+
+        .hero .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px 22px;
+            margin-top: 18px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 10px;
+            border-radius: 999px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        section {
+            padding: 36px 0;
+        }
+
+        h2 {
+            font-size: 22px;
+            margin: 0 0 14px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            /* 轻微阴影，提升层次感（兼容性好） */
+            box-shadow: 0 1px 2px rgba(2, 6, 23, 0.04), 0 8px 24px rgba(2, 6, 23, 0.06);
+        }
+
+        .grid {
+            display: grid;
+            gap: 18px;
+        }
+
+        @media (min-width: 900px) {
+            .grid.two {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .grid.three {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        ul.clean {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 22px 0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .contact-list {
+            display: grid;
+            gap: 10px;
+        }
+
+        .kv {
+            display: grid;
+            grid-template-columns: 96px 1fr;
+            gap: 8px;
+        }
+
+        .kv .k {
+            color: var(--muted);
+        }
+    </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "深圳市乐学免教育科技有限公司",
+        "foundingDate": "2019-04-19",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "深圳市",
+          "addressRegion": "广东省",
+          "streetAddress": "福田区莲花街道莲花北社区莲花路1116号莲花北村39栋",
+          "addressCountry": "中国"
+        },
+        "url": "https://jf-xia.github.io/"
+      }
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="container nav">
+            <div class="brand">深圳市乐学免教育科技有限公司</div>
+            <nav>
+                <a href="#about">公司介绍</a>
+                <a href="#brand">品牌介绍</a>
+                <a href="#contact">联系我们</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>让学习更高效、更普惠</h1>
+                <p>深圳市乐学免教育科技有限公司，成立于2019年04月19日，专注于以科技驱动的学习与教学创新。</p>
+
+            </div>
+        </div>
+
+        <section id="about">
+            <div class="container grid two">
+                <div class="card">
+                    <h2>公司介绍</h2>
+                    <p>
+                        我们致力于以科技提升学习效率与教学体验，秉承“普惠、专业、高效”的理念，
+                        不断探索教育与技术的深度融合，为各类学习者与教育机构提供可靠的产品与服务。
+                    </p>
+                    <p>
+                        面向未来，我们将继续坚持长期主义与稳健发展，专注打磨用户价值，推动教育创新可持续发展。
+                    </p>
+                </div>
+                <div class="card">
+                    <h2>核心理念</h2>
+                    <ul class="clean">
+                        <li><strong>以人为本：</strong>围绕学习者体验进行产品与服务设计。</li>
+                        <li><strong>科技向善：</strong>用技术降低学习门槛，提升教育公平与效率。</li>
+                        <li><strong>专业严谨：</strong>重视数据与证据驱动的改进，持续迭代优化。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="brand">
+            <div class="container">
+                <div class="card">
+                    <h2>品牌介绍</h2>
+                    <div class="grid three">
+                        <div>
+                            <h3>品牌愿景</h3>
+                            <p>助力每一位学习者在数字时代高效成长，成为终身学习的受益者。</p>
+                        </div>
+                        <div>
+                            <h3>价值主张</h3>
+                            <p>以可靠的产品与贴近场景的服务，为用户创造清晰可感的学习价值。</p>
+                        </div>
+                        <div>
+                            <h3>品牌特质</h3>
+                            <p>专业、可信、开放、创新——面向真实问题的持续解决能力。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <div class="card">
+                    <h2>联系我们</h2>
+                    <div class="contact-list">
+                        <div class="kv">
+                            <div class="k">公司名称</div>
+                            <div>深圳市乐学免教育科技有限公司</div>
+                        </div>
+                        <div class="kv">
+                            <div class="k">成立日期</div>
+                            <div>2019年04月19日</div>
+                        </div>
+                        <div class="kv">
+                            <div class="k">公司地址</div>
+                            <div>深圳市福田区莲花街道莲花北社区莲花路1116号莲花北村39栋</div>
+                        </div>
+                        <div class="kv">
+                            <div class="k">电子邮箱</div>
+                            <div>happylearningr@163.com</div>
+                        </div>
+                        <div class="kv">
+                            <div class="k">联系电话</div>
+                            <div>13603058235</div>
+                        </div>
+                    </div>
+                    <p style="margin-top:12px;color:var(--muted);font-size:14px;">如需添加邮箱/电话，请告知，我们将即时更新页面信息。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <span>© <span id="y"></span> 深圳市乐学免教育科技有限公司</span>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('y').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
